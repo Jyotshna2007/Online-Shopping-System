@@ -28,5 +28,5 @@ This structured approach ensures loose coupling between components, better reada
 
 ---
 
-Author: **Pragnya Yelisetti**  
-GitHub: https://github.com/Pragnyayelisetti
+Author: **Kondepudi Jyotshna**  
+GitHub: https://github.com/Jyotshna2007
